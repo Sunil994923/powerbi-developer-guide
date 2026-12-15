@@ -1,0 +1,4 @@
+# Only needed to rebuild the PDFs / Markdown (python build/build.py). Also requires Microsoft Edge or Google Chrome.
+markdown>=3.5
+pygments>=2.15
+pypdf>=4.0

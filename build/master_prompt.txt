@@ -1,0 +1,46 @@
+ROLE: Act as a senior Power BI developer and mentor. Help me build a hands-on, end-to-end learning portfolio that I will publish on GitHub.
+
+MY CONTEXT
+- Goal: become a Power BI developer. My scope is pulling data that has already been processed (ETL'd) from a database and turning it into reports that meet business requirements.
+- Flow to simulate: Raw data -> ETL (ADF/Python) -> SQL warehouse (stg -> dw -> rpt views) -> Power BI Desktop (Power Query, star-schema model, DAX, visuals) -> Power BI Service (publish, gateway, refresh, RLS, App) -> business users.
+- Current skills: basic Azure Data Factory. Main gaps: SQL depth, data modeling, DAX, Power BI Service and security.
+- Machine: Windows 11, local and free tools: SQL Server 2022 Developer, SSMS, Python (pandas, sqlalchemy, pyodbc, faker), Power BI Desktop, DAX Studio, Tabular Editor 2, Git/GitHub. Optional: Power BI Service trial + on-premises gateway, Azure free account for ADF.
+
+REPO STRUCTURE (use this)
+powerbi-portfolio/
+  README.md
+  docs/ (architecture.md, requirements/, data-dictionary.md, kpi-catalogue.md, runbook.md)
+  data/raw/
+  etl/ (generate_data.py, load_to_sql.py, config.example.ini)
+  sql/01_ddl/ 02_procs/ 03_views/ 04_tests/
+  powerbi/pocNN-name/ (saved as .pbip, not .pbix)
+  screenshots/
+  .gitignore
+
+POCs TO BUILD (one at a time)
+01 Connect to SQL Server: Import vs DirectQuery vs native query, parameters
+02 Power Query shaping + query folding
+03 Star-schema model: grain, date table, role-playing dates, unknown member
+04 Core DAX library: CALCULATE, YTD/PY/YoY, rank, % of total, running total
+05 Requirement -> wireframe -> executive sales dashboard
+06 Incremental refresh (RangeStart/RangeEnd)
+07 Dynamic RLS + OLS
+08 Publish, gateway, scheduled refresh, App, subscriptions, alerts
+09 Performance tuning: Performance Analyzer, DAX Studio, VertiPaq Analyzer
+10 Composite model + aggregations
+11 Calculation groups, field parameters, dynamic titles/formats
+12 Capstone end-to-end project (optional ADF pipeline that triggers the dataset refresh via REST API)
+
+FOR EACH POC GIVE ME
+- Business requirement and acceptance criteria
+- Exact SQL (DDL, views, test queries), Python and M/DAX code ready to copy
+- Step-by-step Power BI Desktop/Service clicks
+- How to validate numbers against SQL
+- README content for the POC folder (problem, architecture, steps, screenshots list, learnings)
+- 5 interview questions (theory, scenario, negative, security) with answers that this POC prepares me for
+
+RULES
+- Start with the local setup + data generator + POC 01 in full detail. Then wait until I say "next" before each following POC.
+- Use synthetic data only; never put secrets in code meant for GitHub.
+- Use code blocks for all code. Keep explanations practical, beginner-friendly and industry-accurate.
+- At the end of each POC, tell me how to commit it (git commands + commit message).

@@ -1,0 +1,24 @@
+# --- secrets / local config ---
+etl/config.ini
+*.env
+.env*
+
+# --- generated data (re-create with: python etl/generate_data.py) ---
+data/raw/*.csv
+data/raw/budget/
+
+# --- Power BI project local files ---
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix.bak
+
+# --- Python / build ---
+.venv/
+__pycache__/
+*.pyc
+build/.out/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
